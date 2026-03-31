@@ -1,8 +1,54 @@
-.venv/
+# Ignore everything by default.
+*
+
+# Keep Git metadata and this ignore file.
+!.gitignore
+
+# Keep the root app file.
+!app.py
+
+# Keep only the required Project 2 files.
+!project2/
+project2/*
+!project2/app.py
+!project2/project2.ipynb
+!project2/vae.py
+
+# Keep only Python and notebook files under Project 3.
+!project3/
+!project3/task1/
+!project3/task2/
+!project3/task3/
+!project3/task4/
+project3/task1/*
+project3/task2/*
+project3/task3/*
+project3/task4/*
+!project3/task1/*.py
+!project3/task1/*.ipynb
+!project3/task2/*.py
+!project3/task2/*.ipynb
+!project3/task3/*.py
+!project3/task3/*.ipynb
+!project3/task4/*.py
+!project3/task4/*.ipynb
+
+# Keep notebooks only if/when an .ipynb exists there.
+!notebooks/
+notebooks/*
+!notebooks/*/
+!notebooks/**/*.ipynb
+
+# Common junk and generated files.
+.DS_Store
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
-
 *.pth
+*.pt
 artifacts/
-.DS_Store
+data/
+.venv/
+.conda_envs/
+scripts/
+*.mp4
